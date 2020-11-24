@@ -11,3 +11,5 @@ These styles have a color scheme that was intended to be viewed under white or r
 The roads are colored orange and have varying line weights and labels based on road type and capacity (MTFCC). Nothing smaller than a Dirt Road (MTFCC S1400) are labeled. The MTFCC coding is built into the TIGER/Line files.
 
 [Road Style File](https://github.com/HighDesertDrew/QGIS_Quick_Tutorials/blob/main/Styles/Road_Pretty_REDLIGHT.qml)
+
+![Eureka Nevada](https://raw.githubusercontent.com/HighDesertDrew/QGIS_Quick_Tutorials/main/Screenshots/Eureka%20Nevada.PNG)
