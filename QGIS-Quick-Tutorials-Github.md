@@ -9,3 +9,5 @@ The goal of this project is to encourage the use of QGIS and publicly available 
 
 ## Sections in this Repository
 
+**Styles** - This is the first section uploaded and shares some custom styles that were created earlier.
+
